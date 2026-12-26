@@ -826,6 +826,14 @@ body {
   background-color: #f3f4f6;
 }
 
+.project-detail-image--vertical {
+  width: auto;
+  max-width: 100%;
+  max-height: 900px;
+  margin-right: auto;
+  margin-left: auto;
+  object-fit: contain;
+}
 .experience-detail-figure {
   margin: 2rem 0;
   overflow: hidden;
