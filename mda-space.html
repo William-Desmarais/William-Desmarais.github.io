@@ -1,87 +1,80 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>MDA Space Internships | William Desmarais</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body class="project-detail-page">
-    <main>
-      <section class="project-detail-hero">
-        <div class="project-detail-hero__bg" aria-hidden="true" style="background-image: url('images/aurora.png');"></div>
-        <div class="project-detail-hero__overlay" aria-hidden="true"></div>
-        <div class="project-detail-hero__content">
-          <p class="project-detail-hero__eyebrow">Experience</p>
-          <h1 class="project-detail-title">MDA Space — Internships</h1>
-          <p class="project-detail-subtitle">Two internships at MDA Space — tasks ranged from EGSE and test support to systems integration.</p>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MDA Space | William Desmarais</title>
+  <meta name="description" content="During two internships in Sainte-Anne-de-Bellevue, Québec, I worked on satellite signal timing, antenna characterization and electrical test equipment.">
+  <meta name="theme-color" content="#091e34">
+  <link rel="icon" type="image/svg+xml" href="signal.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html#home" aria-label="William Desmarais, home"><img src="signal.svg" alt="" width="38" height="38">WD</a>
+      <button class="menu" type="button" aria-controls="navigation" aria-expanded="false" hidden><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg> Menu</button>
+      <nav id="navigation" aria-label="Main">
+        <a href="index.html#experience" aria-current="location">Experience</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#education">Education</a>
+        <a href="index.html#beyond-engineering">About</a>
+        <a class="contact-link" href="index.html#contact">Contact <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap return"><a class="back" href="index.html#experience"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg> Back to experience</a></div>
+    <div class="banner">
+      <div class="wrap">
+        <div>
+          <p class="eyebrow">Satellite communications</p>
+          <h1>MDA Space</h1>
+          <p class="summary">During two internships in Sainte-Anne-de-Bellevue, Québec, I worked on satellite signal timing, antenna characterization and electrical test equipment.</p>
+          <div class="jump"><a href="#systems">Systems engineering</a><a href="#egse">EGSE testing</a></div>
         </div>
+        <img src="images/web/satellite.webp" width="1100" height="275" alt="" class="banner-photo">
+      </div>
+    </div>
+    <article class="story" aria-label="MDA Space">
+      <section id="systems">
+        <h2>Systems Engineering Student</h2>
+        <p class="date">May – August 2026</p>
+        <p>To measure the delay introduced by satellite signal processing, I needed to compare the same point on two waveforms. I used their rising edges as timing references.</p>
+        <h3>Signal capture and processing</h3>
+        <p>I built a setup to capture two signals simultaneously using a Keysight N5182B signal generator, PNA network analyzers and an Ettus USRP X310 software-defined radio. My Python algorithm adjusted the detection thresholds automatically and calculated the time between the two rising edges.</p>
+        <h3>Integration and verification</h3>
+        <p>I used Python sockets to relay live telemetry from a virtual machine to a device on another network. I also wrote test documentation and automated ClamAV installation and scanning on an offline Linux system.</p>
       </section>
-
-      <!-- Internship 1 -->
-      <section class="project-detail-section">
-        <div class="project-detail-content">
-          <a class="project-detail-back" href="index.html">← Back to portfolio</a>
-
-          <h2>Electrical Ground Support Equipment (EGSE) Engineering Student</h2>
-          <p class="experience-date">September 2025 – December 2025</p>
-
-          <p>
-            Supported EGSE engineering and test activities. Responsibilities included designing test racks for Flight Model Antenna board testing, making power calculations to ensure all components in the rack do not exceed power limits the rack's designated outlet, analyzing test data to document engineering results.
-          </p>
-
-          <figure class="experience-detail-figure">
-            <img src="images/Anachoic.jpg" alt="MDA Space anechoic chamber">
-            <figcaption>Anechoic chamber used for antenna and electromagnetic compatibility testing.</figcaption>
-          </figure>
-
-          <ul>
-            <li>Performed automated multi-port S-parameter characterization and measurement of antenna systems
-using Keysight PXIe M9019A and M980xA VNA modules, programmed via CodeOne</li>
-            <li>Designed and supported EGSE test stations for EMC engineering qualification and Flight Models,
-including hardware setup and test readiness </li>
-            <li>Executed EMC testing on qualification hardware, including Radiated Susceptibility (RS), Conducted
-Susceptibility (CS), Radiated Emissions (RE), Conducted Emissions (CE), and ESD </li>
-            <li>Processed and analyzed high-volume test data using Vantage Enterprise (Verifide) to support
-engineering review and reporting</li>
-          </ul>
-        </div>
+      <section id="egse">
+        <h2>Electrical Ground Support Equipment (EGSE) Engineering Student</h2>
+        <p class="date">September – December 2025</p>
+        <p>I designed test racks for flight-model antenna boards. Before connecting the instruments, I calculated the total power demand of each rack and checked it against the rating of its designated outlet.</p>
+        <h3>Automated RF measurements</h3>
+        <p>I ran automated multiport S-parameter measurements using CodeOne and Keysight M980xA vector network analyzer modules in an M9019A PXIe chassis. I used Vantage Enterprise to process the test data for engineering review.</p>
+        <h3>Electromagnetic compatibility (EMC)</h3>
+        <p>I set up test stations and tested qualification hardware for radiated and conducted emissions, radiated and conducted susceptibility, and electrostatic discharge (ESD).</p>
+        <figure class="figure portrait-photo">
+          <a href="images/Anachoic.jpg"><img src="images/web/chamber.webp" width="825" height="1100" alt="William surrounded by absorber panels in the MDA Space anechoic chamber" loading="lazy"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10V3h7m4 0h7v7m0 4v7h-7m-4 0H3v-7"/></svg></a>
+          <figcaption>Inside the anechoic chamber used for antenna and EMC testing.</figcaption>
+        </figure>
       </section>
-
-      <!-- Internship 2 -->
-      <section class="project-detail-section">
-        <div class="project-detail-content">
-          <h2>Systems Engineering Student</h2>
-          <p class="experience-date">May 2026 – August 2026</p>
-
-          <p>
-            Worked with systems and integration teams supporting verification activities, integration tests, and multidisciplinary coordination. Focus areas included creating algorithms and test setups to calculate the time delay of a signal processed by the satellites, writing socket programming code to relay data in real time from a virtual machine to a device connected on an other network and test documentation redaction
-          </p>
-
-          <ul>
-            <li>Developped a python algorithm to calculate the time delay of 2 signals based on their rising edge with automatic threshold adaptation</li>
-            <li>Used Keysight N5182B Signal generator, PNA's and Ettus USRP x310 Software Defined Radio to create a test setup allowing us to capture two signals simultaneously </li>
-            <li>Used python socket programming to relay real time telemetry data from an offline device to another network connected device</li>
-            <li>Installed ClamAV anti virus solution to an offline device and created an automatic scanning and installation algorithm on linux</li>
-          </ul>
-        </div>
-      </section>
-    </main>
-
-    <script>
-      const heroBackground = document.querySelector('.project-detail-hero__bg');
-      const heroSection = document.querySelector('.project-detail-hero');
-
-      if (heroBackground && heroSection) {
-        const fadeDistance = 500;
-        const updateHeroFade = () => {
-          const scrollTop = window.scrollY;
-          const opacity = Math.max(0, 1 - scrollTop / fadeDistance);
-          heroBackground.style.opacity = opacity;
-        };
-        window.addEventListener('scroll', updateHeroFade, { passive: true });
-        updateHeroFade();
-      }
-    </script>
-  </body>
+      <div class="pager">
+        <a class="back" href="index.html#experience"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg> Back to experience</a>
+        <a class="text-link" href="brp.html">Next employer <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 William Desmarais</span>
+      <a href="mailto:wd3smarais@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/william-desmarais-288b502a0/">LinkedIn</a>
+      <a href="#top">Back to top <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+    </div>
+  </footer>
+</body>
 </html>

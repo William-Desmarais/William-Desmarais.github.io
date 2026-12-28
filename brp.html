@@ -1,77 +1,78 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>BRP Internship | William Desmarais</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body class="project-detail-page">
-    <main>
-      <section class="project-detail-hero">
-        <div class="project-detail-hero__bg" aria-hidden="true" style="background-image: url('images/seadoo.png');"></div>
-        <div class="project-detail-hero__overlay" aria-hidden="true"></div>
-        <div class="project-detail-hero__content">
-          <p class="project-detail-hero__eyebrow">Experience</p>
-          <h1 class="project-detail-title">BRP — Sea-Doo Mechatronics Engineering Student</h1>
-          <p class="project-detail-subtitle">Worked on Sea-Doo platform — mechatronics and predictive engineering tasks.</p>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BRP Sea-Doo | William Desmarais</title>
+  <meta name="description" content="As a mechatronics engineering student, I assembled a portable version of a Sea-Doo electrical system and investigated audio faults across software versions.">
+  <meta name="theme-color" content="#091e34">
+  <link rel="icon" type="image/svg+xml" href="signal.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html#home" aria-label="William Desmarais, home"><img src="signal.svg" alt="" width="38" height="38">WD</a>
+      <button class="menu" type="button" aria-controls="navigation" aria-expanded="false" hidden><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg> Menu</button>
+      <nav id="navigation" aria-label="Main">
+        <a href="index.html#experience" aria-current="location">Experience</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#education">Education</a>
+        <a href="index.html#beyond-engineering">About</a>
+        <a class="contact-link" href="index.html#contact">Contact <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap return"><a class="back" href="index.html#experience"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg> Back to experience</a></div>
+    <div class="banner">
+      <div class="wrap">
+        <div>
+          <p class="eyebrow">Valcourt, QC · January – April 2025</p>
+          <h1>BRP Sea-Doo</h1>
+          <p class="summary">As a mechatronics engineering student, I assembled a portable version of a Sea-Doo electrical system and investigated audio faults across software versions.</p>
+
+        </div>
+        <img src="images/web/watercraft.webp" width="762" height="330" alt="" class="banner-photo">
+      </div>
+    </div>
+    <article class="story" aria-label="BRP Sea-Doo">
+      <section>
+        <h2>A Sea-Doo in a briefcase</h2>
+        <p>Testing a new software build on a complete watercraft meant having the vehicle available. A portable electrical test bench brought the essential subsystems into the office.</p>
+        <p>I followed the wiring diagrams to assemble and validate the electrical subsystems in a compact enclosure. This let the team test software and electrical changes at a desk.</p>
+        <div class="pair">
+          <figure class="figure product">
+            <a href="images/seadoo2.png"><img src="images/seadoo2.png" width="253" height="115" alt="Side view of a black and red Sea-Doo personal watercraft" loading="lazy"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10V3h7m4 0h7v7m0 4v7h-7m-4 0H3v-7"/></svg></a>
+            <figcaption>Sea-Doo personal watercraft.</figcaption>
+          </figure>
+          <figure class="figure product">
+            <a href="images/seadoo3.png"><img src="images/seadoo3.png" width="234" height="190" alt="Sea-Doo pontoon with a canopy" loading="lazy"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10V3h7m4 0h7v7m0 4v7h-7m-4 0H3v-7"/></svg></a>
+            <figcaption>Sea-Doo pontoon.</figcaption>
+          </figure>
         </div>
       </section>
-
-      <section class="project-detail-section">
-        <div class="project-detail-content">
-          <a class="project-detail-back" href="index.html">← Back to portfolio</a>
-
-          <h2>What I did</h2>
-          <p class="experience-date">January 2025 – April 2025</p>
-
-          <p>
-            During this internship, responsibilities included designing and testing electrical and mechanical systems, performing data analysis, and supporting prototype testing.
-          </p>
-          <p>Some interesting projects I worked was the creation of a Sea-Doo in a box. 
-            This consists of a compact model of all the electrical systems in a Sea-Doo to
-            test new softwares and electrical systems from an office.
-          </p>
-          <p>I also analyzed and troubleshooted issues with the speaker system on certain software versions.
-            These issues were resolved by implementing a patch to the software and testing the new version aftwerwards.
-          </p>
-
-          <div class="brp-image-grid">
-            <figure class="brp-image-card">
-              <img src="images/seadoo2.png" alt="Sea-Doo electrical systems work">
-              <figcaption>Sea-Doo Personnal Water Craft (PWC) .</figcaption>
-            </figure>
-            <figure class="brp-image-card">
-              <img src="images/seadoo3.png" alt="Sea-Doo engineering work">
-              <figcaption>Sea-Doo Pontoon .</figcaption>
-            </figure>
-          </div>
-
-          <ul>
-            <li>Assembled and validated electrical subsystems for a seadoo in a briefcase (compact model of the electrical systems only) by following the electrical diagrams</li>
-            <li>Analyzed test data and provided recommendations to improve electrical system performance</li>
-            <li>Analyzed and resolved audio system issues on some sea-doo models </li>
-            <li>Conducted electrical and software testing on Sea-Doo vehicles, with a strong focus on CAN protocol
-communication and debugging C code </li>
-          </ul>
-        </div>
+      <section>
+        <h2>Troubleshooting an audio fault</h2>
+        <p>The speaker system on certain Sea-Doo models behaved differently across software versions. I investigated the fault and tested the patched software to confirm that it resolved the issue.</p>
+        <p>My vehicle tests also involved analyzing Controller Area Network (CAN) bus communication, debugging C code and documenting the results for the engineering team.</p>
       </section>
-    </main>
-
-    <script>
-      const heroBackground = document.querySelector('.project-detail-hero__bg');
-      const heroSection = document.querySelector('.project-detail-hero');
-
-      if (heroBackground && heroSection) {
-        const fadeDistance = 500;
-        const updateHeroFade = () => {
-          const scrollTop = window.scrollY;
-          const opacity = Math.max(0, 1 - scrollTop / fadeDistance);
-          heroBackground.style.opacity = opacity;
-        };
-        window.addEventListener('scroll', updateHeroFade, { passive: true });
-        updateHeroFade();
-      }
-    </script>
-  </body>
+      <div class="pager">
+        <a class="back" href="index.html#experience"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg> Back to experience</a>
+        <a class="text-link" href="cezinc.html">Next employer <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 William Desmarais</span>
+      <a href="mailto:wd3smarais@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/william-desmarais-288b502a0/">LinkedIn</a>
+      <a href="#top">Back to top <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+    </div>
+  </footer>
+</body>
 </html>

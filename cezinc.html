@@ -1,63 +1,71 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>CEZinc — Electrical Maintenance</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body class="project-detail-page">
-    <main>
-      <section class="project-detail-hero">
-        <div class="project-detail-hero__bg" aria-hidden="true" style="background-image: url('images/cezinc.jpg');"></div>
-        <div class="project-detail-hero__overlay" aria-hidden="true"></div>
-        <div class="project-detail-hero__content">
-          <p class="project-detail-hero__eyebrow">Experience</p>
-          <h1 class="project-detail-title">CEZinc — Electrical Maintenance Supervisor & Planner</h1>
-          <p class="project-detail-subtitle">Worked on maintenance planning, documentation, and coordination with engineering teams.</p>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CEZinc | William Desmarais</title>
+  <meta name="description" content="As an electrical maintenance supervisor and planner at Canadian Electrolytic Zinc Limited, I connected equipment inspections with parts ordering and maintenance scheduling.">
+  <meta name="theme-color" content="#091e34">
+  <link rel="icon" type="image/svg+xml" href="signal.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html#home" aria-label="William Desmarais, home"><img src="signal.svg" alt="" width="38" height="38">WD</a>
+      <button class="menu" type="button" aria-controls="navigation" aria-expanded="false" hidden><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg> Menu</button>
+      <nav id="navigation" aria-label="Main">
+        <a href="index.html#experience" aria-current="location">Experience</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#education">Education</a>
+        <a href="index.html#beyond-engineering">About</a>
+        <a class="contact-link" href="index.html#contact">Contact <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap return"><a class="back" href="index.html#experience"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg> Back to experience</a></div>
+    <div class="banner">
+      <div class="wrap">
+        <div>
+          <p class="eyebrow">Salaberry-de-Valleyfield, QC · May – August 2024</p>
+          <h1>CEZinc</h1>
+          <p class="summary">As an electrical maintenance supervisor and planner at Canadian Electrolytic Zinc Limited, I connected equipment inspections with parts ordering and maintenance scheduling.</p>
+
         </div>
+
+      </div>
+    </div>
+    <article class="story" aria-label="CEZinc">
+      <section>
+        <h2>Planning maintenance before a failure</h2>
+        <p>I inspected industrial motors, conductors and other electrical equipment. When I found signs of a problem, I ordered the necessary replacement parts and planned the work before the equipment failed.</p>
+        <p>I also prepared asset reports, maintained technical documentation and worked with engineering teams and external consultants to verify equipment records.</p>
+        <figure class="figure portrait-photo">
+          <a href="images/cezinc.jpg"><img src="images/web/plant.webp" width="825" height="1100" alt="William wearing protective equipment inside the zinc production plant" loading="lazy"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10V3h7m4 0h7v7m0 4v7h-7m-4 0H3v-7"/></svg></a>
+          <figcaption>On the production floor at CEZinc.</figcaption>
+        </figure>
       </section>
-
-      <section class="project-detail-section">
-        <div class="project-detail-content">
-          <a class="project-detail-back" href="index.html">← Back to portfolio</a>
-
-          <h2>What I did</h2>
-          <p class="experience-date">May 2024 – August 2024</p>
-
-          <p>
-            Supported maintenance planning and project coordination, produced detailed asset reports, and worked with consultants and stakeholders for quality assurance of asset information.
-          </p>
-          <p> Some responsibilities I had included preventive maintenance where I would inspect large electric motors, conductors
-            and other equipment to ensure they were in good working condition. If issues were found i would order the pieces and plan the 
-            replacement before breaks actually happened.
-          </p>
-          <p>Gained lots of knowledge of high power transformers and electrical equipments by working closely with experienced senior engineers.</p>
-
-          <ul>
-            <li>Managed technical documentation and project records for maintenance</li>
-            <li>Coordinated with engineering teams and external consultants</li>
-            <li>Gained exposure to industrial-scale zinc electrolysis processes, electrode behavior and material
-deposition </li>
-          </ul>
-        </div>
+      <section>
+        <h2>Electrical equipment in zinc production</h2>
+        <p>Working alongside senior engineers gave me a closer look at high-power transformers and industrial zinc electrolysis, including how electrode behaviour affects metal deposition.</p>
       </section>
-    </main>
-
-    <script>
-      const heroBackground = document.querySelector('.project-detail-hero__bg');
-      const heroSection = document.querySelector('.project-detail-hero');
-
-      if (heroBackground && heroSection) {
-        const fadeDistance = 500;
-        const updateHeroFade = () => {
-          const scrollTop = window.scrollY;
-          const opacity = Math.max(0, 1 - scrollTop / fadeDistance);
-          heroBackground.style.opacity = opacity;
-        };
-        window.addEventListener('scroll', updateHeroFade, { passive: true });
-        updateHeroFade();
-      }
-    </script>
-  </body>
+      <div class="pager">
+        <a class="back" href="index.html#experience"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg> Back to experience</a>
+        <a class="text-link" href="mda-space.html">Next employer <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 William Desmarais</span>
+      <a href="mailto:wd3smarais@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/william-desmarais-288b502a0/">LinkedIn</a>
+      <a href="#top">Back to top <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+    </div>
+  </footer>
+</body>
 </html>
