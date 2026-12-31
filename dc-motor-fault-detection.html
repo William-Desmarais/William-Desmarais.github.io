@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>DC motor fault detection | William Desmarais</title>
-  <meta name="description" content="At 7 seconds, I simulated a speed-sensor failure. A neural network supplied a replacement signal so the simulated motor could keep running.">
+  <meta name="description" content="I used MATLAB and Simulink to test whether a neural network could keep a pump motor running after a speed sensor failed.">
   <meta name="theme-color" content="#091e34">
   <link rel="icon" type="image/svg+xml" href="signal.svg">
   <link rel="stylesheet" href="styles.css">
@@ -33,7 +33,7 @@
         <div>
           <p class="eyebrow">Controls · MATLAB and Simulink</p>
           <h1>DC motor fault detection</h1>
-          <p class="summary">At 7 seconds, I simulated a speed-sensor failure. A neural network supplied a replacement signal so the simulated motor could keep running.</p>
+          <p class="summary">A faulty speed sensor can bring a large industrial pump to a stop even when the motor is healthy. Avoiding one unplanned shutdown could save thousands of dollars in lost production.</p>
 
         </div>
 
@@ -41,8 +41,9 @@
     </div>
     <article class="story" aria-label="DC motor fault detection">
       <section>
-        <h2>Response to a failed sensor</h2>
-        <p>The yellow trace shows the simulated motor speed before and after the failure. The switch to the estimated signal produced a small disturbance, then the response settled close to its previous level.</p>
+        <h2>A backup for the speed sensor</h2>
+        <p>I wanted to give maintenance crews time to diagnose a sensor fault without stopping the pump. In Simulink, I trained a neural network to estimate motor speed from voltage, current and torque.</p>
+        <p>At <strong>7 seconds</strong>, I simulated a speed sensor failure. The controller switched to the estimate and the simulated motor kept running. The yellow trace shows a brief spike before the speed settles near its previous value.</p>
         <figure class="figure trace">
           <a href="images/sensor_fault.png"><img src="images/sensor_fault.png" width="1916" height="894" alt="Simulated motor response with a small disturbance at seven seconds" loading="lazy"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10V3h7m4 0h7v7m0 4v7h-7m-4 0H3v-7"/></svg></a>
           <figcaption>Motor speed over a 10-second simulation. The dashed line marks the sensor failure at 7 s.</figcaption>
@@ -51,12 +52,14 @@
       </section>
       <section>
         <h2>Estimating the missing measurement</h2>
-        <p>I generated training data across a range of motor operating conditions. The model recorded voltage, torque, current and angular speed. A long short-term memory (LSTM) neural network learned to estimate one measurement from the other three.</p>
+        <p>I recorded voltage, current, torque and angular speed across a range of simulated operating conditions. I used these time series to train a long short-term memory (LSTM) network to estimate one measurement from the other three.</p>
         <figure class="figure">
           <a href="images/MATLab_Simulink_motor.png"><img src="images/MATLab_Simulink_motor.png" width="1226" height="520" alt="Simulink model showing the motor, sensors, estimator and signal switch" loading="lazy"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10V3h7m4 0h7v7m0 4v7h-7m-4 0H3v-7"/></svg></a>
           <figcaption>The Simulink model connects the motor and its sensors to the estimator and switching logic.</figcaption>
         </figure>
-        <p>Once the system detected a speed-sensor fault, the switch routed the estimate to the controller. The design assumes a single failed sensor. With two or more simultaneous faults, the model shuts the motor down.</p>
+        <p>The model handles one sensor failure at a time. If two or more sensors fail, it shuts the motor down.</p>
+        <h3>Could we spot a fault earlier?</h3>
+        <p>I’d like to test whether a growing difference between the measured and estimated speeds could reveal sensor drift. That could give maintenance crews time to inspect the sensor before it fails.</p>
       </section>
       <div class="pager">
         <a class="back" href="index.html#projects"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg> Back to projects</a>
